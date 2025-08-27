@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; 
+    margin: 0;
+    font-family: 'Press Start 2P', cursive, monospace; 
+    background: linear-gradient(135deg, #0a0a20, #0d0d30, #1a0a30); 
+    color: #e0e0e0;
+    overflow: hidden;
+    perspective: 1000px; 
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+h1 {
+    color: #ff00ff;
+    text-shadow: 0 0 15px rgba(255, 0, 255, 0.8), 0 0 30px rgba(255, 0, 255, 0.5); 
+    margin-bottom: 25px;
+    font-size: 3em; 
+    letter-spacing: 5px;
+    transform: rotateX(10deg) scale(1.05);
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.5)); 
+}
+
+canvas {
+    background-color: #000000; 
+    border: 6px solid #00ffff; 
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.7), 0 0 60px rgba(0, 255, 255, 0.4); 
+    border-radius: 12px;
+    display: block; 
+    transform: translateZ(0); 
+    transition: box-shadow 0.3s ease; 
+}
+
+canvas:hover {
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.9), 0 0 80px rgba(0, 255, 255, 0.6); 
+}
+
